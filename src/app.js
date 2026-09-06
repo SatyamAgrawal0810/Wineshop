@@ -87,13 +87,12 @@ app.use(
         'http://localhost:3000',
         'https://localhost:5173', // For local HTTPS testing
         'https://wine-shop-kiz6.onrender.com',
+        'https://wineshop-frontend.vercel.app',
+        'https://winestitute.com',
+        'https://www.winestitute.com',
+        'https://www.thewinestitute.com',
       ];
 
-      // In production, also allow same-origin requests (when frontend is served by backend)
-      if (env.NODE_ENV === 'production') {
-        return callback(null, true);
-      }
-      
       if (allowedOrigins.indexOf(origin) !== -1) {
         callback(null, true);
       } else {
